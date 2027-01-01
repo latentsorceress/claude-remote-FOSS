@@ -1,0 +1,27 @@
+# Gradle / build output
+.gradle/
+.kotlin/
+build/
+app/build/
+.cxx/
+captures/
+
+# IDE
+.idea/
+*.iml
+local.properties
+
+# Signing material and secrets: never commit
+*.jks
+*.keystore
+keystore.properties
+release-keys/
+
+# Artifacts
+*.apk
+*.aab
+
+# On-device debug logs
+claude-foss-debug-*.txt
+
+.gradle-home/

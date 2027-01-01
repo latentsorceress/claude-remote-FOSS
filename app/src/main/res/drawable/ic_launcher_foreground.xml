@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Original glyph: a terminal prompt ">_", not any trademarked logo. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- chevron ">" -->
+    <path
+        android:fillColor="#E07A5F"
+        android:pathData="M38,34 L62,54 L38,74 L44,80 L74,54 L44,28 Z" />
+    <!-- cursor "_" -->
+    <path
+        android:fillColor="#E07A5F"
+        android:pathData="M58,76 H80 V84 H58 Z" />
+</vector>
