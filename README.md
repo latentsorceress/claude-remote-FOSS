@@ -105,6 +105,11 @@ app/src/main/
   res/                layout, theme, strings, icons
 ```
 
+## Install
+
+Signed APKs are on the
+[releases page](https://github.com/latentsorceress/claude-remote-FOSS/releases).
+
 ## Building
 
 Requires a JDK 17+ and the Android SDK (platform 37, build-tools).
